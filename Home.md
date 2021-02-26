@@ -12,4 +12,7 @@
 * คลิกที่https://www.jenkins.io/download/ เลือกระบบปฏิบัติการณ์ที่ต้องการ จากนั้่นดาวโหลด
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/02.PNG)
 * คลิกที่ไฟล์ที่ดาวโหลดจากนั้นกด Next
+* หลังจากติดตั้งเรียบร้อยแล้วจะปรากฏหน้าต่างบนบราวเซอร์ที่ URL เป็น http://localhost:8080 เพื่อให้Unlock Jenkins ด้วย Initial Administrator password ซึ่ง Jenkins จะกำหนด Location ให้การเก็บพาสเวิร์ดดังกล่าวให้ทราบ
+![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/03.PNG)
+
 
