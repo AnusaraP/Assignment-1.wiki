@@ -61,7 +61,7 @@
 
 
 
-** 4. ติดตั้งและตั้งค่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้**
+**4. ติดตั้งและตั้งค่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้**
 
 * เลือก New Item จากนั้นตั้งชื่อที่ต้องการจะสร้าง เช่น Demo Robot Framework
 
@@ -74,6 +74,7 @@
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/11.PNG)
 
 * กำหนด source Code Management โดยใช้ URL git ที่ต้องการ กดApply และ save
+
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/12.PNG)
 
 * เพิ่มคำสั่งให้ Jenkins รันการทดสอบ ส่วนการ Build ให้เลือก Add build step > Execute Windows batch command จากนั้นเพิ่ม Command “robot .” เข้าไป
@@ -86,13 +87,13 @@
 
 * เพิ่มคำสั่งการแสดงผลให้กับ Job นี้ โดยเพิ่ม Publish Robot Framework Test Results เข้าไปภายใต้
 Post-build Actions แล้วตั้งค่าดังนี้
-Directory of Robot output: .
+**Directory of Robot output:** .
 **Output xml name:** **/output*.xml
 **Report html name:** **/report*.html
-* Log html name: **/log*.html
-* Other file to copy: **screenshot*.jpg
+**Log html name:** **/log*.html
+**Other file to copy:** **screenshot*.jpg
 **Enable cache: checked**
-* Threshold for build result: 100.0 และ 100.0
+**Threshold for build result:** 100.0 และ 100.0
 **Use threshold for critical tests only:** checked
 
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/15.PNG)
