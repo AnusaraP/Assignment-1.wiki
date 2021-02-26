@@ -4,4 +4,8 @@
 
 ## สิ่งที่ต้องทำ
 1. ติดตั้ง java jdk
-![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/01.PNG)
+> คลิกที่ https://www.oracle.com/java/technologies/javase-jdk15-downloads.html เพื่อดาวโหลดJava SE Development Kit 15.0.2 ให้ตรงระบบปฏิบัติการณ์ที่ต้องการ
+> คลิกไฟล์ที่ดาวโหลดมาจากนั้นกด Next จนติดตั้งเสร็จ และกด close
+https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/01.PNG
+
+
