@@ -9,7 +9,7 @@
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/01.PNG)
 
 
-** 2. วิธีการติดตั้ง Jenkins **
+**** 2. วิธีการติดตั้ง Jenkins ****
 * คลิกที่https://www.jenkins.io/download/ เลือกระบบปฏิบัติการณ์ที่ต้องการ จากนั้่นดาวโหลด
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/02.PNG)
 * คลิกที่ไฟล์ที่ดาวโหลดจากนั้นกด Next
