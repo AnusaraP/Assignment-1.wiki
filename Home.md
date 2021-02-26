@@ -55,7 +55,7 @@
 
 
 ***
-**4. Jenkins สามารถ Pull code จาก GitHub ได้ **
+**4. Jenkins สามารถ Pull code จาก GitHub ได้**
 * เลือก new item ตั้งชื่อ และเลือก Freestyle project
 
 ![](https://github.com/AnusaraP/Assignment-1/blob/main/image_jenkins/c1.PNG)
