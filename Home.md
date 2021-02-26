@@ -31,9 +31,6 @@
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/3.PNG)
 
 
-
-***
-
 ***
 
 **3. ตั้งค่า Jenkins ให้สามารถรันการทดสอบด้วย Robot Framework ได้**
@@ -58,10 +55,29 @@
 
 
 ***
+**4. Jenkins สามารถ Pull code จาก GitHub ได้ **
+* เลือก new item ตั้งชื่อ และเลือก Freestyle project
+
+![](https://github.com/AnusaraP/Assignment-1/blob/main/image_jenkins/c1.PNG)
+
+* กำหนด source Code Management โดยใช้ URL git ที่ต้องการ กดApply และ save
+
+![](https://github.com/AnusaraP/Assignment-1/blob/main/image_jenkins/c2.PNG)
 
 
+***
+**5. Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ**
+* เลือก new item ตั้งชื่อ และเลือก pipeline
 
-**4. ติดตั้งและตั้งค่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้**
+![](https://github.com/AnusaraP/Assignment-1/blob/main/image_jenkins/p1.PNG)
+
+* เลือก Pipeline กดApply และ save
+
+![](https://github.com/AnusaraP/Assignment-1/blob/main/image_jenkins/p2.PNG)
+
+***
+
+**6. ติดตั้งและตั้งค่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้**
 
 * เลือก New Item จากนั้นตั้งชื่อที่ต้องการจะสร้าง เช่น Demo Robot Framework
 
@@ -101,3 +117,4 @@ Post-build Actions แล้วตั้งค่าดังนี้
 * กด Apply และ Save Job จากนั้นรันการทดสอบด้วยการกด Build now
 
 ![](https://github.com/AnusaraP/Assignment-1/blob/ed25f730f84b07276f4c4513fe50a952996d7fdd/image_jenkins/16.PNG)
+
